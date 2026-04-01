@@ -1,0 +1,9 @@
+{
+  "workbench.externalBrowser": "chrome",
+  "livePreview.customExternalBrowser": "Chrome",
+  "debug.javascript.defaultRuntimeExecutable": {
+    "pwa-node": "node"
+  },
+
+  "liveServer.settings.CustomBrowser": "chrome"
+}
