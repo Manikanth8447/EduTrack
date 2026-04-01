@@ -1,6 +1,6 @@
 # EduTrack — Student Management System
 
-A full-stack student management platform built during internship at Incresol.
+A full-stack student management platform built during my training at my first software company as a Java Developer.
 
 ## Tech Stack
 - **Frontend** — React.js
